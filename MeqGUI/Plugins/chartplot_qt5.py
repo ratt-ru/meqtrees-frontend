@@ -788,7 +788,7 @@ class ChartPlot(QWidget):
       else:
         save_file = title + png_str + '.png'
     save_file_no_space= save_file.replace(' ','_')
-    result = QPixmap.grabWidget(self._Zoom[crvtemp-self._ref_chan]).save(save_file_no_space, "PNG")
+    result = self._Zoom[crvtemp-self._ref_chan].grab().save(save_file_no_space, "PNG")
 
   def set_offset(self,parameters=None):
     """ Update the display offset.

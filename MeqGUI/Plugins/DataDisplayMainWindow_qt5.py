@@ -522,7 +522,7 @@ class DisplayMainWindow(QMainWindow):
     name_components.append(str(self._png_number));
     save_file = "_".join(name_components).replace(' ','_')+".png";
     try:
-      pm = QPixmap.grabWidget(chartplot);
+      pm = chartplot.grab();
       pm.save(save_file, "PNG");
       return save_file,None;
     except:

@@ -594,7 +594,7 @@ class ResultPlotter(GriddedPlugin):
     else:
       save_file = self._node_name + title + png_str + '.png'
     save_file_no_space= save_file.replace(' ','_')
-    result = Qt.QPixmap.grabWidget(self.layout_parent).save(save_file_no_space, "PNG")
+    result = self.layout_parent.grab().save(save_file_no_space, "PNG")
 
     
   def set_data (self,dataitem,default_open=None,**opts):

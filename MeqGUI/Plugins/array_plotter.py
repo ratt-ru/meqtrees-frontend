@@ -166,7 +166,7 @@ class ArrayPlotter(GriddedPlugin):
     else:
       save_file = title + png_str + '.png'
     save_file_no_space= save_file.replace(' ','_')
-    result = Qt.QPixmap.grabWidget(self.layout_parent).save(save_file_no_space, "PNG")
+    result = self.layout_parent.grab().save(save_file_no_space, "PNG")
 
   def create_layout_stuff(self):
     """ create grid layouts into which plotter widgets are inserted """
